@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCC Roastery | Telve & Bluejay Coffee</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="theme-telve">
+    <div class="brand-bg-overlay"></div>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="logo.png" alt="UCC Roastery Logo" class="brand-logo">
+            </div>
+            <div class="brand-switcher">
+                <img src="türk_kahve-removebg-preview.png" alt="Telve accent" class="switcher-accent accent-telve">
+                <button id="switch-telve" class="active" onclick="setTheme('telve')">TELVE</button>
+                <button id="switch-bluejay" onclick="setTheme('bluejay')">BLUEJAY</button>
+                <img src="coffee-beans-isolated-on-white-600nw-2625247213-removebg-preview.png" alt="Bluejay accent"
+                    class="switcher-accent accent-bluejay">
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <i data-lucide="menu"></i>
+                <div class="hamburger-lines">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+            <div class="nav-container">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#brands">Brands</a></li>
+                    <li><a href="#brewing">Brewing</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#journey">Journey</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="badge">Welcome</h2>
+                    <h1 class="hero-title">
+                        <span class="telve-text">TELVE</span>
+                        <span class="bluejay-text">BLUEJAY</span>
+                    </h1>
+                    <p class="hero-desc">
+                        <span class="telve-text">Experience the deep, traditional flavors of premium Telve Turkish
+                            Coffee. Meticulously roasted and ultra-fine ground for the perfect brew.</span>
+                        <span class="bluejay-text">Explore the vibrant world of Bluejay Specialty Bean Coffee. Discover
+                            unique flavor profiles and carefully selected single-origin beans.</span>
+                    </p>
+                    <div class="cta-group">
+                        <a href="#brands" class="btn btn-primary">Start Exploring</a>
+                        <a href="#contact" class="btn btn-secondary">Work With Us</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Background Typography -->
+            <div class="hero-bg-text">
+                <span class="telve-text">TRADITION</span>
+                <span class="bluejay-text">FRESHNESS</span>
+            </div>
+
+            <div class="hero-image-container">
+                <!-- Floating Particles -->
+                <div class="particle-container">
+                    <div class="particle p1"></div>
+                    <div class="particle p2"></div>
+                    <div class="particle p3"></div>
+                    <div class="particle p4"></div>
+                    <div class="particle p5"></div>
+                    <div class="particle p6"></div>
+                    <div class="particle p7"></div>
+                    <div class="particle p8"></div>
+                </div>
+                <div class="floating-coffee coffee-telve"></div>
+                <div class="floating-coffee coffee-bluejay"></div>
+            </div>
+        </section>
+
+        <section id="brands" class="brands-section">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <h2>Our Coffee Experiences</h2>
+                    <p>Meticulously selected beans for every palate.</p>
+                </div>
+
+                <div class="brand-cards">
+                    <div class="brand-card card-telve reveal tilt-card">
+                        <div class="brand-image-wrapper">
+                            <img src="telve__1_-removebg-preview.png" alt="Telve Turkish Coffee" class="brand-image">
+                        </div>
+                        <h3>Telve Turkish Coffee</h3>
+                        <p>A rich and traditional Turkish Coffee experience, just like it's brewed on sand. Real flavor
+                            with ultra-fine grind, preserved aroma through our special roasting techniques.</p>
+                        <ul class="features">
+                            <li><i data-lucide="check"></i> Traditional Roasting</li>
+                            <li><i data-lucide="check"></i> Fine Grind</li>
+                            <li><i data-lucide="check"></i> Rich Aroma</li>
+                        </ul>
+                    </div>
+
+                    <div class="brand-card card-bluejay reveal tilt-card">
+                        <div class="brand-image-wrapper">
+                            <img src="bean-removebg-preview.png" alt="Bluejay Bean Coffee" class="brand-image">
+                        </div>
+                        <h3>Bluejay Bean Coffee</h3>
+                        <p>A 3rd wave coffee experience from the world's most elite farms. Specialty beans where notes
+                            dance and acidity is perfectly balanced. Freshly roasted whole beans.</p>
+                        <ul class="features">
+                            <li><i data-lucide="check"></i> Single Origin Beans</li>
+                            <li><i data-lucide="check"></i> Specialty Quality</li>
+                            <li><i data-lucide="check"></i> Fresh Roasted Whole Bean</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="brewing" class="brewing-section">
+            <div class="container">
+                <div class="section-header center reveal">
+                    <h2>Brewing Mastery</h2>
+                    <p>Techniques perfected for our signature roasts.</p>
+                </div>
+
+                <div class="brewing-grid">
+                    <div class="brewing-visual reveal">
+                        <img src="telve__1_-removebg-preview.png" alt="Brewing Telve" class="telve-text">
+                        <img src="bean-removebg-preview.png" alt="Brewing Bluejay" class="bluejay-text">
+                    </div>
+                    <div class="brewing-steps reveal">
+                        <!-- Telve Steps -->
+                        <div class="telve-text">
+                            <h3>Traditional Turkish Coffee</h3>
+                            <div class="step-card">
+                                <span class="step-num">01</span>
+                                <p>Add 1 scoop of ultra-fine coffee and 1 cup of water per person to the cezve.</p>
+                            </div>
+                            <div class="step-card">
+                                <span class="step-num">02</span>
+                                <p>Stir gently once, then heat slowly on low fire or hot sand.</p>
+                            </div>
+                            <div class="step-card">
+                                <span class="step-num">03</span>
+                                <p>When the foam starts to rise, pour into cups and serve with a glass of water.</p>
+                            </div>
+                        </div>
+                        <!-- Bluejay Steps -->
+                        <div class="bluejay-text">
+                            <h3>The Art of Pour-over</h3>
+                            <div class="step-card">
+                                <span class="step-num">01</span>
+                                <p>Rinse filter with hot water and add 20g of medium-grind specialty beans.</p>
+                            </div>
+                            <div class="step-card">
+                                <span class="step-num">02</span>
+                                <p>Perform a 30s bloom with 40g of water, then pour remaining water in circles.</p>
+                            </div>
+                            <div class="step-card">
+                                <span class="step-num">03</span>
+                                <p>Target a 3-minute total brew time for optimal clarity and sweetness.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section reveal">
+            <div class="container">
+                <div class="grid">
+                    <div class="about-text">
+                        <h2 class="section-title">Why UCC Roastery?</h2>
+                        <p>Coffee is not just a drink for us; it's a passion and an art. Knowing the story of every
+                            bean, we process it in the most accurate way.</p>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <h3>10+</h3>
+                                <p>Harvest Regions</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>100%</h3>
+                                <p>Freshness Guarantee</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>Century</h3>
+                                <p>Of Tradition</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image-overlay reveal">
+                        <div class="dual-image-reveal">
+                            <img src="telve__1_-removebg-preview.png" alt="Telve Coffee" class="reveal-img-1">
+                            <img src="bean-removebg-preview.png" alt="Bluejay Coffee" class="reveal-img-2">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="journey" class="journey-section">
+            <div class="parallax-bg"></div>
+            <div class="container">
+                <div class="section-header center reveal">
+                    <h2>From Farm to Cup</h2>
+                    <p>Transparent and traceable quality in every bean.</p>
+                </div>
+                <div class="journey-timeline">
+                    <!-- Step 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="telve-text">
+                                <h4>Istanbul 1554: The Origin</h4>
+                                <p>The first coffeehouses in history opened in Istanbul, transforming a simple bean into
+                                    a world-renowned social ritual and heritage.</p>
+                            </div>
+                            <div class="bluejay-text">
+                                <h4>Ethical Sourcing</h4>
+                                <p>We work directly with farmers in Ethiopia, Colombia, and Brazil to ensure fair wages
+                                    and sustainable practices.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="telve-text">
+                                <h4>Ottoman Coffeehouse Culture</h4>
+                                <p>Refined over centuries, the art of slow-roasting in copper pans created the unique
+                                    profile of traditional Turkish coffee.</p>
+                            </div>
+                            <div class="bluejay-text">
+                                <h4>Artisanal Roasting</h4>
+                                <p>Small-batch roasting monitors every second of the chemical reaction for a perfect
+                                    profile.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="telve-text">
+                                <h4>The Mastery of Ground</h4>
+                                <p>The secret lies in the ultra-fine grind, a technique preserved by master roasters to
+                                    ensure the perfect foam and body in every cup.</p>
+                            </div>
+                            <div class="bluejay-text">
+                                <h4>Expert Packaging</h4>
+                                <p>Degassing valves and light-proof packaging preserve the aroma until the moment you
+                                    open the bag.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section reveal">
+            <div class="container">
+                <div class="glass-form-container">
+                    <div class="section-header">
+                        <h2>Get In Touch</h2>
+                        <p>You can fill out the form to get information about our coffees.</p>
+                    </div>
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email Address" required>
+                        </div>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="UCC Roastery Logo" class="footer-logo">
+                    <p>Discover every version of coffee.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#brands">Brands</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Social Media</h4>
+                    <div class="social-icons">
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 UCC Roastery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
